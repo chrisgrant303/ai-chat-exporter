@@ -25,7 +25,7 @@ Formerly AI Chat Exporter (Chrome) and Full Chat Exporter (Firefox). This reposi
 ## Free and Pro
 
 - Free: the chat you have open, saved as one Markdown file. No account with us.
-- Pro: $4.99, one-time, no subscription. Pro unlocks the downloads named above and **Export all open AI chats → Markdown**. Export all saves each reachable open supported chat tab as a separate Markdown file. It does not download your account history.
+- Pro: $9.99, one-time, no subscription. Pro unlocks the downloads named above and **Export all open AI chats → Markdown**. Export all saves each reachable open supported chat tab as a separate Markdown file. It does not download your account history.
 
 ## Check the file before you use it
 
